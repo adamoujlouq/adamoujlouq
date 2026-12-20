@@ -4,8 +4,6 @@
 
 I'm a Computer Science bachelor's student at EPFL, based in Lausanne, with graduation expected in January 2027. I build software across Android applications, distributed systems, and machine learning experiments.
 
-I'm looking for internships and tech opportunities where I can contribute to reliable software and data-driven products.
-
 [LinkedIn](https://www.linkedin.com/in/adamoujlouq) · [GitHub](https://github.com/adamoujlouq)
 
 ## Selected projects
